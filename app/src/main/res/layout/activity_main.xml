@@ -23,13 +23,14 @@
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="369dp"
             android:layout_height="546dp"
-            android:padding="4dp">
+            android:padding="4dp"
+            tools:ignore="ExtraText">
 
             <ImageView
                 android:id="@+id/header_image"
                 android:layout_width="match_parent"
                 android:layout_height="200dp"
-                android:src="@drawable/auto"
+                android:src="@drawable/mustang"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintHorizontal_bias="1.0"
                 app:layout_constraintStart_toStartOf="parent"
@@ -41,7 +42,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Crown Victoria"
+                android:text="Mustang"
                 android:textAlignment="center"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintHorizontal_bias="0.0"
@@ -67,7 +68,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="The Ford Crown Victoria, also known as the Crown Vic, is a full-size sedan that was produced by Ford from 1992 to 2012. It was known for its robust construction, spacious interior, and was popular in police and taxi fleets. The 2025 model marks its return, featuring modern luxury and advanced technology, including a turbocharged 3.5L V6 engine and a 5.0L V8 option for enhanced performance. The Crown Victoria is recognized for its durability and has a rich history in American automotive culture."
+                android:text="El Ford Mustang, introducido en 1964, es la tercera más antigua placa de identificación de la compañía de motor que todavía está en producción hoy en día. Ford le dio una sensación de autos deportivos, con un largo capó y la cubierta trasera corta, y el Ford Mustang inspiró el pony car, clase del coche americano, allanando el camino para que competidores como el Camaro, Barracuda y jabalina. El paquete de GT era el nivel de equipamiento de lujo del Mustang, diseñado para alta velocidad y comodidad."
                 android:textAlignment="center"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -80,7 +81,7 @@
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="R3 CardView"
+        android:text="R4 RecyclerView"
         android:textSize="34sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -93,26 +94,12 @@
         android:id="@+id/button"
         android:layout_width="235dp"
         android:layout_height="66dp"
-        android:text="Ver mas..."
+        android:text="Ver las Recycler View"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="1.0" />
-
-    <com.airbnb.lottie.LottieAnimationView
-        android:id="@+id/lottieAnimation"
-        android:layout_width="52dp"
-        android:layout_height="51dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.097"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.012"
-        app:lottie_autoPlay="true"
-        app:lottie_loop="true"
-        app:lottie_rawRes="@raw/mi_animacion" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

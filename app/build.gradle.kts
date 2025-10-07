@@ -36,6 +36,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
     implementation("androidx.activity:activity-ktx:1.10.1")
     implementation("com.airbnb.android:lottie:6.1.0")
     implementation("androidx.cardview:cardview:1.0.0")

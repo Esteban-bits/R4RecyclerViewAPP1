@@ -24,9 +24,9 @@ class MainActivity2 : AppCompatActivity() {
         recyclerView.layoutManager = LinearLayoutManager(this)
 
         val listaAuto = listOf(
-            Car("Crown Victoria", "Sedán clásico de Ford", R.drawable.auto),
-            Car("Mustang GT", "Deportivo 90's", R.drawable.mustang),
-            Car("Dodge Cirrus", "Comodo y Veloz", R.drawable.oip_6)
+            Car("Ford Victoria", "CardView Principal", R.drawable.auto),
+            Car("Mustang", "RecyclerView1", R.drawable.mustang),
+            Car("Dodge Cirrus", "RecyclerView2", R.drawable.oip_6)
         )
 
         recyclerView.adapter = AutoAdaptador(listaAuto)
